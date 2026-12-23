@@ -1,0 +1,15 @@
+Date,Category,Amount,Note,Month
+2026-01-01,Food,250.0,Lunch,2026-01
+2026-01-04,Groceries,900.0,Groceries,2026-01
+2026-01-05,Groceries,850.0,Vegetables,2026-01
+2026-01-12,Shopping,2000.0,Clothes,2026-01
+2026-02-02,Food,450.0,Dinner,2026-02
+2026-02-15,Travel,3500.0,Trip,2026-02
+2026-02-20,Transport,200.0,Auto,2026-02
+2026-03-01,Food,1200.0,Monthly groceries,2026-03
+2026-03-03,Bills,1800.0,Electricity,2026-03
+2026-03-18,Entertainment,650.0,Movie,2026-03
+2026-04-04,Health,1100.0,Medicine,2026-04
+2026-04-15,Shopping,750.0,Shoes,2026-04
+2026-05-01,Transport,150.0,Bus,2026-05
+2026-12-03,Food,300.0,Snacks,2026-12

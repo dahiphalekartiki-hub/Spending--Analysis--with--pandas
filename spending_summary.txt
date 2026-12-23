@@ -1,0 +1,31 @@
+SPENDING ANALYSIS – FIVE FINDINGS
+=================================
+1. Total recorded spending is 14,100.00 across 14 valid transactions.
+2. The highest-spending category is Travel (3,500.00, 24.8% of total).
+3. The month with the highest spending is 2026-02 (4,150.00).
+4. The month with the lowest spending is 2026-05 (150.00).
+5. 1 rows were removed because of invalid dates/amounts, non-positive amounts, or duplicate transactions.
+
+Valid transactions: 14
+Rows removed: 1
+Total spending: 14,100.00
+
+Monthly totals:
+Month
+2026-01    4000.0
+2026-02    4150.0
+2026-03    3650.0
+2026-04    1850.0
+2026-05     150.0
+2026-12     300.0
+
+Category totals:
+Category
+Travel           3500.0
+Shopping         2750.0
+Food             2200.0
+Bills            1800.0
+Groceries        1750.0
+Health           1100.0
+Entertainment     650.0
+Transport         350.0
