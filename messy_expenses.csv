@@ -1,0 +1,16 @@
+﻿Date,Category,Amount,Note
+01-01-2026,food,₹250,Lunch
+2026/01/03,Food ,"1,200",Monthly groceries
+5 Jan 2026,GROCERY,₹850.00,Vegetables
+2026-01-05,transport,150,Bus
+12/01/2026,Shopping,"2,000",Clothes
+2026-02-02,FOODS,450,Dinner
+15-Feb-2026,Travel,"₹3,500",Trip
+2026/02/20,transportation,200,Auto
+03-03-2026,Bills,"1,800",Electricity
+2026-03-12,food,300,Snacks
+18 Mar 2026,Entertainment,₹650,Movie
+2026-04-01,groceries,900,Groceries
+04/04/2026,Health,"1,100",Medicine
+2026-04-15,shopping,750,Shoes
+bad-date,Food,500,Invalid date example
